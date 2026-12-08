@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "product": "navigationdash",
+  "stable": {
+    "version": "1.18.1",
+    "tag": "navigationdash-v1.18.1",
+    "url": "https://github.com/DevilDogTG/Packages.DevDogs.TruckSimulator/releases/download/navigationdash-v1.18.1/DevDogs.TruckSimulator.NavigationDash-1.18.1.zip",
+    "sha256": "a7be79b63219cc9713ae45fce37699d11287c69b9a0b3e010f11efce1024bda7",
+    "size": 2888032,
+    "notes": "https://github.com/DevilDogTG/Packages.DevDogs.TruckSimulator/releases/tag/navigationdash-v1.18.1",
+    "published": "2026-12-08"
+  },
+  "beta": null
+}
