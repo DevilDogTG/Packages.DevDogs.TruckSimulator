@@ -15,4 +15,4 @@ SimHub plugin for ETS2 and ATS: extra truck, job, lights, speed-camera radar and
 
 Releases tagged `trucksimulator-vX.Y.Z-dev.N` are betas for testers.
 
-_Packages start here with the first release after the move; until then use the source repository's releases._
+_Packages start here at 1.10.0; older versions are in the [source repository's releases](https://github.com/DevilDogTG/SimHub.Plugins.TruckSimulator/releases)._
