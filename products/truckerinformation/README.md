@@ -7,9 +7,15 @@ currency.
 
 ## Install
 
+From DevDogs.TruckSimulator 1.14.0, open the plugin's **Settings** tab in SimHub: it offers to install this dashboard
+when it is missing, and installs newer releases once it is there.
+
+By hand:
+
 1. Download `Trucker.Information.vX.Y.Z.simhubdash` from the newest `truckerinformation-v*` release.
 2. Double-click it, or import it in SimHub's Dash Studio.
 
 Releases tagged `truckerinformation-vX.Y.Z-dev.N` are betas for testers.
 
-_Packages start here with the first release after the move; until then use the source repository's releases._
+`channel.json` in this folder is read by the plugin to install and update the dashboard. Do not link to it as a
+download page.
