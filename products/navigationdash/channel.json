@@ -11,12 +11,12 @@
     "published": "2026-12-15"
   },
   "beta": {
-    "version": "1.29.0-dev.6",
-    "tag": "navigationdash-v1.29.0-dev.6",
-    "url": "https://github.com/DevilDogTG/Packages.DevDogs.TruckSimulator/releases/download/navigationdash-v1.29.0-dev.6/DevDogs.TruckSimulator.NavigationDash-1.29.0-dev.6.zip",
-    "sha256": "3230e829c0a5874ff25664d844a38ea7ec23c18e79b20d63172b0307dafd753d",
-    "size": 3115291,
-    "notes": "https://github.com/DevilDogTG/Packages.DevDogs.TruckSimulator/releases/tag/navigationdash-v1.29.0-dev.6",
+    "version": "1.29.0-dev.7",
+    "tag": "navigationdash-v1.29.0-dev.7",
+    "url": "https://github.com/DevilDogTG/Packages.DevDogs.TruckSimulator/releases/download/navigationdash-v1.29.0-dev.7/DevDogs.TruckSimulator.NavigationDash-1.29.0-dev.7.zip",
+    "sha256": "0f3a31604f72514a01fda6288bf4baed44e489c6ea7a3ed8ceea1f96ac9d8561",
+    "size": 3116390,
+    "notes": "https://github.com/DevilDogTG/Packages.DevDogs.TruckSimulator/releases/tag/navigationdash-v1.29.0-dev.7",
     "published": "2026-12-16"
   }
 }
