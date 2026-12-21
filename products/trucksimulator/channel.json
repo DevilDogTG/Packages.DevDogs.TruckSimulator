@@ -11,12 +11,12 @@
     "published": "2026-12-18"
   },
   "beta": {
-    "version": "1.17.0-dev.3",
-    "tag": "trucksimulator-v1.17.0-dev.3",
-    "url": "https://github.com/DevilDogTG/Packages.DevDogs.TruckSimulator/releases/download/trucksimulator-v1.17.0-dev.3/DevDogs.TruckSimulator-1.17.0-dev.3.zip",
-    "sha256": "2b14c280c79641c0b7b69b964cfc5d96fc431469bab89f69b5e8a0fce41920d2",
-    "size": 722639,
-    "notes": "https://github.com/DevilDogTG/Packages.DevDogs.TruckSimulator/releases/tag/trucksimulator-v1.17.0-dev.3",
-    "published": "2026-12-20"
+    "version": "1.17.0-dev.4",
+    "tag": "trucksimulator-v1.17.0-dev.4",
+    "url": "https://github.com/DevilDogTG/Packages.DevDogs.TruckSimulator/releases/download/trucksimulator-v1.17.0-dev.4/DevDogs.TruckSimulator-1.17.0-dev.4.zip",
+    "sha256": "74bdff0964eea47b0e1d66e3022a1aebe9b83b5fa5bff4753f7add5fd2c3ebe7",
+    "size": 726931,
+    "notes": "https://github.com/DevilDogTG/Packages.DevDogs.TruckSimulator/releases/tag/trucksimulator-v1.17.0-dev.4",
+    "published": "2026-12-21"
   }
 }
