@@ -11,12 +11,12 @@
     "published": "2026-12-20"
   },
   "beta": {
-    "version": "2.5.0-dev.2",
-    "tag": "truckerinformation-v2.5.0-dev.2",
-    "url": "https://github.com/DevilDogTG/Packages.DevDogs.TruckSimulator/releases/download/truckerinformation-v2.5.0-dev.2/Trucker.Information.v2.5.0-dev.2.simhubdash",
-    "sha256": "ffd91ed56299c09762557aadfb120b8c4248adc00e96f906933ebe6bc0143894",
-    "size": 678827,
-    "notes": "https://github.com/DevilDogTG/Packages.DevDogs.TruckSimulator/releases/tag/truckerinformation-v2.5.0-dev.2",
-    "published": "2026-12-18"
+    "version": "2.6.1-dev.1",
+    "tag": "truckerinformation-v2.6.1-dev.1",
+    "url": "https://github.com/DevilDogTG/Packages.DevDogs.TruckSimulator/releases/download/truckerinformation-v2.6.1-dev.1/Trucker.Information.v2.6.1-dev.1.simhubdash",
+    "sha256": "95e32c8655da29c21dead17be5eaf991efbd11dbcd6aa07a025d4cf50c9e4581",
+    "size": 679127,
+    "notes": "https://github.com/DevilDogTG/Packages.DevDogs.TruckSimulator/releases/tag/truckerinformation-v2.6.1-dev.1",
+    "published": "2026-12-21"
   }
 }
